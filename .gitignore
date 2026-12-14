@@ -1,0 +1,62 @@
+# ==========================================
+# 1. SICUREZZA E CREDENZIALI DATABASE (PDO)
+# ==========================================
+# Escludi file di configurazione locale con password DB o chiavi
+config/db.php
+config/config.local.php
+includes/db_connect.php
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# 2. DATABASE E DUMP SQL TEMPORANEI
+# ==========================================
+# Evita di caricare backup pesanti o dump di test non richiesti
+*.sql.gz
+*.bak
+backup_*.sql
+# (Lascia invece tracciato il tuo schema principale, es. database/idrocontrol_schema.sql)
+
+# ==========================================
+# 3. DIPENDENZE E LOG PHP / SERVER
+# ==========================================
+/vendor/
+composer.phar
+*.log
+php_errors.log
+error_log
+
+# ==========================================
+# 4. UPLOAD UTENTI (es. foto guasti stradali)
+# ==========================================
+# Ignora eventuali file caricati in locale durante i test, ma mantieni la cartella
+uploads/*
+!uploads/.gitkeep
+
+# ==========================================
+# 5. EDITOR, IDE E STRUMENTI DI SVILUPPO
+# ==========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# ==========================================
+# 6. FILE DI SISTEMA OPERATIVO
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
